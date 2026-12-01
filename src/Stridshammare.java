@@ -11,8 +11,13 @@ public class Stridshammare extends Vapen {
     }
 
     @Override
+    public String visa() {
+        return super.visa() + " | Pansarbrytande bonus: +" + pansarbrytandeBonus;
+    }
+
+    @Override
     public void anfall() {
         int totalSkada = getSkada() + pansarbrytandeBonus;
-        System.out.println("Henry drämmer " + getNamn() + " rakt i fiendens hjälm! Krossar plåtrustning för " + totalSkada + "i total skada" );
+        System.out.println("Henry drämmer " + getNamn() + " rakt i fiendens hjälm! Krossar plåtrustning för " + totalSkada + " i total skada"  + " (Skada: " + getSkada() + ", Pansarkrossbonus +" + getPansarbrytandeBonus() + ")");
     }
 }
