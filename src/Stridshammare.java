@@ -20,4 +20,13 @@ public class Stridshammare extends Vapen {
         int totalSkada = getSkada() + pansarbrytandeBonus;
         System.out.println("Henry drämmer " + getNamn() + " rakt i fiendens hjälm! Krossar plåtrustning för " + totalSkada + " i total skada"  + " (Skada: " + getSkada() + ", Pansarkrossbonus +" + getPansarbrytandeBonus() + ")");
     }
+
+    @Override
+    public void reparera() {
+        while (getSkick() < 100) {
+            System.out.println("Henry spänner nitarna och oljar skaftet med ett reparationskit... (Skick just nu: " + getSkick() + " %)");
+            setSkick(getSkick() + 20);
+        }
+        System.out.println(getNamn() + " känns tung och redo för strid igen! (" + getSkick() + " %)");
+    }
 }
