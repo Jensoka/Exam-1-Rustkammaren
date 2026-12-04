@@ -49,5 +49,6 @@ public abstract class Vapen {
 
     public abstract void anfall();
 
+    public abstract void reparera();
 
 }
