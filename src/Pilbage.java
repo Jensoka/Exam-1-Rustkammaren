@@ -33,4 +33,14 @@ public class Pilbage extends Vapen {
     public String visa() {
         return super.visa() + " | Pilar i kogret: " + antalPilar;
     }
+
+    @Override
+    public void reparera() {
+        while (getSkick() < 100) {
+            System.out.println("Henry vaxar bågsträngen och oljar in trästommen... (Skick just nu: " + getSkick() + " %)");
+            setSkick(getSkick() + 5);
+        }
+        System.out.println(getNamn() + " är nu spänd, smidig och i nyskick! (" + getSkick() + " %)");
+    }
 }
+
